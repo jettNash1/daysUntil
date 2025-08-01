@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Days Until Calculator</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Days Until Calculator</h1>
+        </header>
+        
+        <main>
+            <div class="date-inputs">
+                <div class="input-group">
+                    <label for="start-date">From Date:</label>
+                    <input 
+                        type="date" 
+                        id="start-date" 
+                        tabindex="0"
+                        aria-label="Select start date"
+                        required
+                    >
+                </div>
+                
+                <div class="input-group">
+                    <label for="end-date">To Date:</label>
+                    <input 
+                        type="date" 
+                        id="end-date" 
+                        tabindex="0"
+                        aria-label="Select end date"
+                        required
+                    >
+                </div>
+            </div>
+            
+            <div class="options">
+                <div class="checkbox-group">
+                    <input 
+                        type="checkbox" 
+                        id="exclude-weekends" 
+                        tabindex="0"
+                        aria-label="Exclude weekends from calculation"
+                    >
+                    <label for="exclude-weekends">Exclude Weekends</label>
+                </div>
+            </div>
+            
+            <div class="result">
+                <div id="result-display" aria-live="polite">
+                    Select two dates to calculate
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html> 
